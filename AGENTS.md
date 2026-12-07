@@ -288,3 +288,14 @@ Directory settings translate the exact former DeltaLabo/assistants repository
 name to DeltaLabo/staff, including existing legacy Streamlit Secrets. Preserve
 custom repository overrides and legacy token/branch compatibility. Tokens still
 need Contents Read access to the renamed private repository.
+
+<!-- organization-workspace:begin -->
+## Workspace routing
+
+Own device catalogs, locations, stock movements and purchase requests; read recorder IDs/names from Staff.
+
+Read [CONTEXT.md](CONTEXT.md) for selected inputs, outputs, and the check.
+Preserve existing work and load only the task's named sources.
+
+Root files follow the [shared convention](../workspace/ROOT_FILES.md).
+<!-- organization-workspace:end -->
